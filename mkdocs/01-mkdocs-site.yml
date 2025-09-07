@@ -1,0 +1,12 @@
+###
+### mkdocs-site.yml
+###
+docs_dir: Labs
+edit_uri: ""
+repo_name: niv-devops/docs
+repo_url: https://github.com/niv-devops/docs.git
+site_author: 
+site_description: Documentation site for DevOps materials.
+site_dir: ./mkdocs-site
+site_name: Niv DevOps Docs
+site_url: https://niv-devops.github.io/docs/

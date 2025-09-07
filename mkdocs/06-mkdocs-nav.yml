@@ -1,0 +1,43 @@
+###
+### mkdocs-nav.yml
+###
+
+nav:
+  - About: README.md
+  - Template:
+    - Template Guides: template/README.md
+    - Documentation Site Template: template/documentation-site-template.md
+    - GitHub Avatars Setup Guide: template/github-avatars-setup.md
+    - Installation Guide: template/installation-guide.md
+    - init_site.sh Script: template/understanding-init-script.md
+  - Fundamentals:
+    - Fundamental: fundamentals/README.md
+    - What is DevOps: fundamentals/what-is-devops.md
+    - DevOps Frameworks: fundamentals/devops-frameworks.md
+    - Other Concepts: fundamentals/other-concepts.md
+    - Microservices: fundamentals/microservices.md
+    - Operating Systems: fundamentals/operating-systems.md
+    - Networking: fundamentals/networking.md
+    - Software Development: fundamentals/software-development.md
+    - Cloud Computing: fundamentals/cloud-computing.md
+  - Tutorials:
+    - Tutorials: tutorials/README.md
+    - Containerization: tutorials/containerization.md
+    - CI/CD: tutorials/cicd.md
+    - Cloud Providers: tutorials/cloud-providers.md
+    - Infrastructure as Code: tutorials/iac.md
+    - Monitoring: tutorials/monitoring.md
+  - Git:
+    - Version Control: git/README.md
+    - GitHub: git/github.md
+    - GitLab: git/gitlab.md
+    - BitBucket: git/bitbucket.md
+  - Programming:
+    - Programming: programming/README.md
+    - Bash: programming/bash.md
+    - PowerShell: programming/powershell.md
+    - Python: programming/python.md
+    - Go: programming/go.md
+    - Ruby: programming/ruby.md
+    - JavaScript: programming/javascript.md
+    - Groovy: programming/groovy.md
